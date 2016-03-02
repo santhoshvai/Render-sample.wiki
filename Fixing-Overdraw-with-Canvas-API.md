@@ -1,0 +1,1 @@
+![Fixing Overdraw with Canvas API](http://i.imgur.com/57XefCp.jpg)
