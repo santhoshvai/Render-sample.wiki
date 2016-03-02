@@ -1,1 +1,4 @@
 ![Fixing Overdraw with Canvas API](http://i.imgur.com/57XefCp.jpg)
+
+* `canvas.clipRect` allows to define the drawable boundaries for a given view. Meaning that if any canvas drawing happens outside these boundaries will be ignored. It helps the **system** to avoid drawing.
+* Customview can do some of that work on its own ahead of time. It would be really helpful if we knew what to draw if its actually outside of the rectangle. We dont have to figure out all that intersection logic ourselves. By using `canvas.quickreject` we can test whether a given area is completely outside the clipping rectangle, and this case you can skip all the drawing work.
